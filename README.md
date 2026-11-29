@@ -1,0 +1,1 @@
+废物桑2，FolderWebServer，源自对fws1的大幅重构（几乎完全重写），现在拥有更简单高效的服务器内核，同时引入了消息驱动模型，完善了插件系统，并且将内联shell等功能做成了插件。现在easy_server.py是socket内核，server.py已经从只是启动器变成了http核心。
