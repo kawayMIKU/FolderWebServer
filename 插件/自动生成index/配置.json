@@ -1,0 +1,10 @@
+{
+    "网站文件夹": "网站",
+    "模板": {
+        "项目": {
+            "文件":   "f'<li class=\"file\"><a href=\"{urllib.parse.quote(name)}\">{html.escape(name)}</a></li>'",
+            "文件夹": "f'<li class=\"dir\"><a href=\"{urllib.parse.quote(name)}/\">{html.escape(name)}/</a></li>'"
+        },
+        "网页": "f'<!DOCTYPE html><html lang=\"zh-CN\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>文件列表</title><style>body{{font-family:system-ui,-apple-system,sans-serif;margin:2em auto;max-width:800px;padding:0 1em;color:#24292e}}h1{{font-size:1.4em;border-bottom:1px solid #e1e4e8;padding-bottom:.3em}}ul{{list-style:none;padding:0}}li{{padding:6px 0;border-bottom:1px solid #f0f0f0}}a{{text-decoration:none;color:#0366d6}}a:hover{{text-decoration:underline}}.dir a{{font-weight:600}}</style></head><body><h1>文件列表</h1><ul>{items}</ul></body></html>'"
+    }
+}
